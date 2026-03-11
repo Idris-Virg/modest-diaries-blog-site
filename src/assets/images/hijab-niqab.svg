@@ -1,0 +1,45 @@
+﻿<svg width='500' height='400' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'>
+  <defs>
+    <linearGradient id='bgGrad4' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' style='stop-color:#F5E6D3;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#E8D4C0;stop-opacity:1' />
+    </linearGradient>
+    <linearGradient id='skinGrad4' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' style='stop-color:#F5D5B8;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#E8B7A0;stop-opacity:1' />
+    </linearGradient>
+    <linearGradient id='niqabGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' style='stop-color:#0A0A0A;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#1A1A1A;stop-opacity:1' />
+    </linearGradient>
+  </defs>
+  <rect width='500' height='400' fill='url(#bgGrad4)'/>
+  <!-- Body -->
+  <ellipse cx='250' cy='340' rx='70' ry='50' fill='#8B6F47'/>
+  <!-- Shoulders -->
+  <ellipse cx='250' cy='280' rx='90' ry='65' fill='#A0806D'/>
+  <!-- Neck -->
+  <rect x='235' y='235' width='30' height='50' fill='url(#skinGrad4)'/>
+  <!-- Niqab - Full face veil -->
+  <ellipse cx='250' cy='170' rx='70' ry='85' fill='url(#niqabGrad)' opacity='0.98'/>
+  <!-- Niqab shaping -->
+  <path d='M 200 140 Q 250 120 300 140 Q 300 220 250 250 Q 200 220 200 140' fill='#0A0A0A' opacity='0.6'/>
+  <!-- Eye openings -->
+  <!-- Left eye opening -->
+  <ellipse cx='220' cy='150' rx='18' ry='22' fill='#F5E6D3'/>
+  <!-- Right eye opening -->
+  <ellipse cx='280' cy='150' rx='18' ry='22' fill='#F5E6D3'/>
+  <!-- Left eye -->
+  <circle cx='220' cy='155' r='6' fill='#2A2A2A'/>
+  <circle cx='222' cy='153' r='2' fill='white'/>
+  <!-- Right eye -->
+  <circle cx='280' cy='155' r='6' fill='#2A2A2A'/>
+  <circle cx='282' cy='153' r='2' fill='white'/>
+  <!-- Eye kohl (makeup) -->
+  <path d='M 208 155 Q 220 165 232 155' stroke='#1A1A1A' stroke-width='2' fill='none'/>
+  <path d='M 268 155 Q 280 165 292 155' stroke='#1A1A1A' stroke-width='2' fill='none'/>
+  <!-- Niqab veil opening definition -->
+  <path d='M 180 180 Q 250 220 320 180' stroke='#0A0A0A' stroke-width='2' fill='none' opacity='0.7'/>
+  <!-- Label -->
+  <text x='250' y='380' font-size='16' font-weight='bold' text-anchor='middle' fill='#8B7355'>Niqab</text>
+</svg>

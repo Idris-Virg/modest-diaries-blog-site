@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Beautiful Typography & Custom Styles for Modest Diaries */
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Elegant body styling */
+body {
+  @apply font-sans text-brown-800;
+  letter-spacing: 0.5px;
+}
+
+/* Enhanced headings with gradient effect */
+h1, h2, h3, h4, h5, h6 {
+  @apply tracking-wide;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #563423 0%, #9B5C3D 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Beautiful link styling */
+a {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+/* Enhanced button styling */
+button, [role="button"] {
+  @apply transition-all duration-300 ease-in-out;
+  box-shadow: 0 4px 15px rgba(90, 52, 35, 0.1);
+}
+
+button:hover, [role="button"]:hover {
+  box-shadow: 0 8px 25px rgba(90, 52, 35, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Card enhancement */
+.shadow-md {
+  box-shadow: 0 4px 20px rgba(90, 52, 35, 0.08);
+}
+
+.shadow-lg {
+  box-shadow: 0 10px 30px rgba(90, 52, 35, 0.12);
+}
+
+.shadow-xl {
+  box-shadow: 0 20px 40px rgba(90, 52, 35, 0.15);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-cream;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brown-400 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-brown-600;
+}
+
+/* Elegant divider lines */
+hr {
+  @apply border-brown-200;
+}
+
+/* Input field styling */
+input, textarea, select {
+  @apply border-brown-200 focus:border-brown-600 focus:ring-brown-600;
+}
+
+/* Smooth image loading */
+img {
+  @apply transition-all duration-300;
+}
+
+/* Elegant fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apply fade-in to list items */
+li {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Floating animation for hero elements */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Glass morphism effect */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(180, 112, 74, 0.1);
+}
+
+/* Elegant hover effects for cards */
+.card-hover {
+  @apply transition-all duration-300 cursor-pointer;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(90, 52, 35, 0.15);
+}
+
+/* Text selection styling */
+::selection {
+  @apply bg-brown-700 text-white;
+}
+
+::-moz-selection {
+  @apply bg-brown-700 text-white;
+}

@@ -1,0 +1,43 @@
+﻿<svg width='500' height='400' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'>
+  <defs>
+    <linearGradient id='bgGrad2' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' style='stop-color:#F5E6D3;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#E8D4C0;stop-opacity:1' />
+    </linearGradient>
+    <linearGradient id='skinGrad2' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' style='stop-color:#F5D5B8;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#E8B7A0;stop-opacity:1' />
+    </linearGradient>
+    <linearGradient id='shaylaGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' style='stop-color:#6B4423;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#4A2C18;stop-opacity:1' />
+    </linearGradient>
+  </defs>
+  <rect width='500' height='400' fill='url(#bgGrad2)'/>
+  <!-- Body -->
+  <ellipse cx='250' cy='340' rx='70' ry='50' fill='#8B6F47'/>
+  <!-- Shoulders/chest area -->
+  <ellipse cx='250' cy='280' rx='85' ry='60' fill='#A0806D'/>
+  <!-- Neck -->
+  <rect x='235' y='240' width='30' height='50' fill='url(#skinGrad2)'/>
+  <!-- Head -->
+  <circle cx='250' cy='160' r='60' fill='url(#skinGrad2)'/>
+  <!-- Shayla - Wrapped around head, neck and shoulders -->
+  <ellipse cx='250' cy='170' rx='75' ry='65' fill='url(#shaylaGrad)' opacity='0.9'/>
+  <!-- Shayla draped over neck and shoulders -->
+  <path d='M 140 220 Q 120 280 180 320 Q 250 330 320 320 Q 380 280 360 220' fill='url(#shaylaGrad)' opacity='0.85'/>
+  <!-- Front face showing -->
+  <circle cx='250' cy='160' r='55' fill='url(#skinGrad2)'/>
+  <!-- Eyes -->
+  <circle cx='225' cy='140' r='5' fill='#2A2A2A'/>
+  <circle cx='275' cy='140' r='5' fill='#2A2A2A'/>
+  <!-- Eyebrows -->
+  <path d='M 215 125 Q 225 120 235 125' stroke='#8B6F47' stroke-width='2' fill='none'/>
+  <path d='M 265 125 Q 275 120 285 125' stroke='#8B6F47' stroke-width='2' fill='none'/>
+  <!-- Nose -->
+  <line x1='250' y1='150' x2='250' y2='170' stroke='#C9A877' stroke-width='2'/>
+  <!-- Mouth -->
+  <path d='M 235 190 Q 250 200 265 190' stroke='#C9A877' stroke-width='2' fill='none'/>
+  <!-- Label -->
+  <text x='250' y='380' font-size='16' font-weight='bold' text-anchor='middle' fill='#8B7355'>Shayla</text>
+</svg>

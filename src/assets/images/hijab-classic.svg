@@ -1,0 +1,48 @@
+﻿<svg width='500' height='400' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'>
+  <defs>
+    <linearGradient id='skinGrad' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' style='stop-color:#F5D5B8;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#E8B7A0;stop-opacity:1' />
+    </linearGradient>
+    <linearGradient id='hijabGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' style='stop-color:#3D3D4D;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#2A2A34;stop-opacity:1' />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width='500' height='400' fill='#F5E6D3'/>
+
+  <!-- Face -->
+  <ellipse cx='250' cy='180' rx='60' ry='70' fill='url(#skinGrad)'/>
+
+  <!-- Neck -->
+  <rect x='230' y='240' width='40' height='50' fill='url(#skinGrad)'/>
+
+  <!-- Classic Hijab - Main Headscarf -->
+  <path d='M 150 100 Q 150 80 250 70 Q 350 80 350 100 Q 350 200 250 280 Q 150 200 150 100' fill='url(#hijabGrad)' />
+
+  <!-- Hijab fold/drape for depth -->
+  <path d='M 160 120 Q 250 95 340 120 Q 340 180 250 240 Q 160 180 160 120' fill='#4A4A5A' opacity='0.6'/>
+
+  <!-- Under-scarf (inner layer) -->
+  <ellipse cx='250' cy='140' rx='55' ry='50' fill='#5A5A6A'/>
+
+  <!-- Face features -->
+  <!-- Eyes -->
+  <circle cx='225' cy='160' r='4' fill='#2A2A2A'/>
+  <circle cx='275' cy='160' r='4' fill='#2A2A2A'/>
+
+  <!-- Nose -->
+  <line x1='250' y1='170' x2='250' y2='185' stroke='#C9A877' stroke-width='2'/>
+
+  <!-- Mouth -->
+  <path d='M 240 200 Q 250 210 260 200' stroke='#C9A877' stroke-width='2' fill='none'/>
+
+  <!-- Hijab pin/brooch detail -->
+  <circle cx='250' cy='120' r='5' fill='#FFD700'/>
+  <circle cx='250' cy='120' r='3' fill='#FFA500'/>
+
+  <!-- Text label -->
+  <text x='250' y='330' font-size='18' font-weight='bold' text-anchor='middle' fill='#8B7355'>Classic Hijab</text>
+</svg>

@@ -1,0 +1,43 @@
+﻿<svg width='500' height='400' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 400'>
+  <defs>
+    <linearGradient id='bgGrad3' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' style='stop-color:#F5E6D3;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#E8D4C0;stop-opacity:1' />
+    </linearGradient>
+    <linearGradient id='skinGrad3' x1='0%' y1='0%' x2='0%' y2='100%'>
+      <stop offset='0%' style='stop-color:#F5D5B8;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#E8B7A0;stop-opacity:1' />
+    </linearGradient>
+    <linearGradient id='chadorGrad' x1='0%' y1='0%' x2='100%' y2='100%'>
+      <stop offset='0%' style='stop-color:#1A1A1A;stop-opacity:1' />
+      <stop offset='100%' style='stop-color:#0F0F0F;stop-opacity:1' />
+    </linearGradient>
+  </defs>
+  <rect width='500' height='400' fill='url(#bgGrad3)'/>
+  <!-- Body -->
+  <ellipse cx='250' cy='340' rx='70' ry='50' fill='#8B6F47'/>
+  <!-- Shoulders -->
+  <ellipse cx='250' cy='280' rx='90' ry='65' fill='#A0806D'/>
+  <!-- Neck -->
+  <rect x='235' y='235' width='30' height='50' fill='url(#skinGrad3)'/>
+  <!-- Head -->
+  <circle cx='250' cy='160' r='60' fill='url(#skinGrad3)'/>
+  <!-- Chador - Semicircular fabric draped -->
+  <path d='M 100 180 Q 100 100 250 80 Q 400 100 400 180 Q 400 300 250 360 Q 200 350 200 320 Q 200 250 250 220 Q 300 250 300 320 Q 300 350 250 360 Q 100 300 100 180' fill='url(#chadorGrad)' opacity='0.92'/>
+  <!-- Chador inner appearance -->
+  <ellipse cx='250' cy='200' rx='130' ry='100' fill='#2A2A2A' opacity='0.5'/>
+  <!-- Face visible -->
+  <circle cx='250' cy='160' r='55' fill='url(#skinGrad3)'/>
+  <!-- Eyes -->
+  <circle cx='225' cy='140' r='5' fill='#2A2A2A'/>
+  <circle cx='275' cy='140' r='5' fill='#2A2A2A'/>
+  <!-- Nose -->
+  <line x1='250' y1='150' x2='250' y2='170' stroke='#C9A877' stroke-width='2'/>
+  <!-- Mouth -->
+  <path d='M 235 190 Q 250 200 265 190' stroke='#C9A877' stroke-width='2' fill='none'/>
+  <!-- Chador edges definition -->
+  <path d='M 140 200 Q 100 250 110 300' stroke='#1A1A1A' stroke-width='3' fill='none' opacity='0.6'/>
+  <path d='M 360 200 Q 400 250 390 300' stroke='#1A1A1A' stroke-width='3' fill='none' opacity='0.6'/>
+  <!-- Label -->
+  <text x='250' y='380' font-size='16' font-weight='bold' text-anchor='middle' fill='#8B7355'>Chador</text>
+</svg>
